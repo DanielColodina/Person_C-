@@ -1,0 +1,14 @@
+C:\Users\danie\OneDrive\Área de Trabalho\Estudos_C#\IntroduçaoCSharp\Intoducao_CS\bin\Debug\net10.0\Intoducao_CS.exe
+C:\Users\danie\OneDrive\Área de Trabalho\Estudos_C#\IntroduçaoCSharp\Intoducao_CS\bin\Debug\net10.0\Intoducao_CS.deps.json
+C:\Users\danie\OneDrive\Área de Trabalho\Estudos_C#\IntroduçaoCSharp\Intoducao_CS\bin\Debug\net10.0\Intoducao_CS.runtimeconfig.json
+C:\Users\danie\OneDrive\Área de Trabalho\Estudos_C#\IntroduçaoCSharp\Intoducao_CS\bin\Debug\net10.0\Intoducao_CS.dll
+C:\Users\danie\OneDrive\Área de Trabalho\Estudos_C#\IntroduçaoCSharp\Intoducao_CS\bin\Debug\net10.0\Intoducao_CS.pdb
+C:\Users\danie\OneDrive\Área de Trabalho\Estudos_C#\IntroduçaoCSharp\Intoducao_CS\obj\Debug\net10.0\Intoducao_CS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danie\OneDrive\Área de Trabalho\Estudos_C#\IntroduçaoCSharp\Intoducao_CS\obj\Debug\net10.0\Intoducao_CS.AssemblyInfoInputs.cache
+C:\Users\danie\OneDrive\Área de Trabalho\Estudos_C#\IntroduçaoCSharp\Intoducao_CS\obj\Debug\net10.0\Intoducao_CS.AssemblyInfo.cs
+C:\Users\danie\OneDrive\Área de Trabalho\Estudos_C#\IntroduçaoCSharp\Intoducao_CS\obj\Debug\net10.0\Intoducao_CS.csproj.CoreCompileInputs.cache
+C:\Users\danie\OneDrive\Área de Trabalho\Estudos_C#\IntroduçaoCSharp\Intoducao_CS\obj\Debug\net10.0\Intoducao_CS.dll
+C:\Users\danie\OneDrive\Área de Trabalho\Estudos_C#\IntroduçaoCSharp\Intoducao_CS\obj\Debug\net10.0\refint\Intoducao_CS.dll
+C:\Users\danie\OneDrive\Área de Trabalho\Estudos_C#\IntroduçaoCSharp\Intoducao_CS\obj\Debug\net10.0\Intoducao_CS.pdb
+C:\Users\danie\OneDrive\Área de Trabalho\Estudos_C#\IntroduçaoCSharp\Intoducao_CS\obj\Debug\net10.0\Intoducao_CS.genruntimeconfig.cache
+C:\Users\danie\OneDrive\Área de Trabalho\Estudos_C#\IntroduçaoCSharp\Intoducao_CS\obj\Debug\net10.0\ref\Intoducao_CS.dll
